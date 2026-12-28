@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.1 — 2026-12-28
+
+- Replaced Galaxy Android, whose repository is gone, with Nebula (keepvaibin/nebula). It is a separate app.
+- Fixed Ship of Harkinian updates: the project moved to linkzenic/Shipwright-Ports and renamed its files.
+
 ## v1.2.0 — 2026-12-28
 
 - Added GT4 Revisited (matt-pulsipher/GT4-revisited).
