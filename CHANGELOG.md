@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.2 — 2026-12-28
+
+- Replaced the Halo CE Android fork with OpenCE (OpenCommunityEdition/OpenCE), the main project it is based on, which is now updated more often.
+
 ## v1.2.1 — 2026-12-28
 
 - Replaced Galaxy Android, whose repository is gone, with Nebula (keepvaibin/nebula). It is a separate app.
