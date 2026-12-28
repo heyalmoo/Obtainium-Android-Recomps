@@ -131,6 +131,19 @@
       "overrideSource": "GitHub"
     },
     {
+      "id": "org.gt4revisited.gt4r",
+      "url": "https://github.com/matt-pulsipher/GT4-revisited",
+      "author": "matt-pulsipher",
+      "name": "GT4 Revisited",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"^gt4r-android\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\", \"about\": \"Gran Turismo 4 (PS2) native port\"}",
+      "categories": [
+        "Recomp"
+      ],
+      "allowIdChange": true,
+      "overrideSource": "GitHub"
+    },
+    {
       "id": "1427406465",
       "url": "https://github.com/heyalmoo/Obtainium-Android-Recomps",
       "author": "heyalmoo",

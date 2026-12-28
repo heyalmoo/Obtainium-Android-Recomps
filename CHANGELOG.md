@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.0 — 2026-12-28
+
+- Added GT4 Revisited (matt-pulsipher/GT4-revisited).
+
 ## v1.1.0 — 2026-10-24
 
 - Added Perfect Dark (izzy2lost/perfect_dark).

@@ -44,6 +44,9 @@ APPS = [
  ("com.perfectdark.port", "izzy2lost/perfect_dark", "Perfect Dark",
   "Perfect Dark (N64)",
   {}),
+ ("org.gt4revisited.gt4r", "matt-pulsipher/GT4-revisited", "GT4 Revisited",
+  "Gran Turismo 4 (PS2)",
+  dict(apkFilterRegEx=r"^gt4r-android\.apk$")),
 ]
 
 def entry(pid, repo, name, about, settings, allow_id_change=True):
